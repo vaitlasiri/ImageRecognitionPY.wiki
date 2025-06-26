@@ -22,8 +22,8 @@ Accomplishments:
 ****6/26/2025 <br>****
 Goals:
 * Budgeting
-* Python Practice
-* 
+* Libraries
+* Psuedo Code
 
 
 
