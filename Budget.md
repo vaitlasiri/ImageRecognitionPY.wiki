@@ -1,0 +1,7 @@
+[Raspberry PI 5](https://www.amazon.com/Raspberry-Pi-8GB-SC1112-Quad-core/dp/B0CK2FCG1K?ref_=ast_sto_dp) - $96.79 <br>
+
+[Raspberry Pi 5 Pack (with Micro SD Card, System Fan, Power supply, ect)](https://www.amazon.com/CanaKit-Raspberry-Starter-Kit-PRO/dp/B0CRSNCJ6Y/ref=sxin_17_pa_sp_search_thematic_sspa?content-id=amzn1.sym.2da95b6c-f59a-4699-bc43-d0ff036c6388%3Aamzn1.sym.2da95b6c-f59a-4699-bc43-d0ff036c6388&crid=15U8CR9BRXYC3&cv_ct_cx=raspberry%2Bpi%2B5&keywords=raspberry%2Bpi%2B5&pd_rd_i=B0CRSNCJ6Y&pd_rd_r=d5c1a879-8526-4c04-a4bd-5dd8f3e83063&pd_rd_w=4xHRZ&pd_rd_wg=6bBtA&pf_rd_p=2da95b6c-f59a-4699-bc43-d0ff036c6388&pf_rd_r=WK2KJZB0TP7NV17975RE&qid=1750957748&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=ras%2Caps%2C350&sr=1-1-6024b2a3-78e4-4fed-8fed-e1613be3bcce-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM&th=1) - $159.99 <br>
+
+[Camera Module](https://www.amazon.com/Raspberry-Pi-Camera-Module-Megapixel/dp/B01ER2SKFS/ref=sr_1_1?crid=379S4I1UC21JL&dib=eyJ2IjoiMSJ9.LXcwA6pudfrqywsACAjxJ7XKRrNDWZEmJ7FVxfkqHCMqH-PH9UWo5Tfx90VCvwIHwl6gGzs8Y8nzEE4zvSz5IqjgI1fa3wk3-fgvKF6BcVbUjG3uWo6-8b1GOyYAMKC65xBIikzr6ikEasgWrkVx9LvmTzhKyU-HTe44qIGxtTKyccNQue_qgbJqnDWjdrkZ8pp-Z_o7pPlmfvIRW93x8Ys8VFt5wPe76rAmBO9lIRE.98mM6qjbteGogpNMzEo2f9PlMeQY-lSlOd4s60bx-CU&dib_tag=se&keywords=raspberry+pi+and+camera+module&qid=1750957827&sprefix=raspberry+pi+and+camera+modul%2Caps%2C138&sr=8-1) - $13.99 <br>
+
+Total Budget: $173.98
