@@ -18,7 +18,13 @@ Goals:
 Accomplishments:
 * Successfully organized WikiPage
 * Video tutorial about Raspberry PI: OpenCV Library integration
-* * 
+
+****6/26/2025 <br>****
+Goals:
+* Budgeting
+* Python Practice
+* 
+
 
 
 
