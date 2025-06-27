@@ -23,7 +23,18 @@ Accomplishments:
 Goals:
 * Budgeting
 * Libraries
-* Psuedo Code
+
+
+Accomplishments:
+* Budgeting page
+* Libraries
+
+****6/27/2025 <br>****
+Goals:
+* Readings
+* Essay
+* Psuedocode
+
 
 
 
