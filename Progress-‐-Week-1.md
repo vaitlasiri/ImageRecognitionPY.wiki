@@ -35,6 +35,13 @@ Goals:
 * Essay
 * Psuedocode
 
+Accomplishments:
+* Ordered Raspberry Pi
+* Readings
+
+
+
+
 
 
 
