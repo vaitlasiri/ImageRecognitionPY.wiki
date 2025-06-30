@@ -5,3 +5,5 @@
 * https://www.youtube.com/watch?v=iOTWZI4RHA8&list=PLPK2l9Knytg7O_okVr-prI1KbZ8GJeMKz
 
 * https://core-electronics.com.au/guides/object-identify-raspberry-pi/
+* https://www.cam.ac.uk/stories/raspberrypi
+     *  Background of Raspberry Pi
