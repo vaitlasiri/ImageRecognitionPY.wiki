@@ -7,3 +7,7 @@
 * https://core-electronics.com.au/guides/object-identify-raspberry-pi/
 * https://www.cam.ac.uk/stories/raspberrypi
      *  Background of Raspberry Pi
+* https://intel.udemy.com/course/complete-python-bootcamp/learn/lecture/9388532#overview
+     * Python Course
+
+
