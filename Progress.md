@@ -1,4 +1,4 @@
- # Week 1 Progress Log
+ # Week 1 
 Raspberry PI Background
 
 | Date       | Goals                                                                                   | Accomplishments                                                                                   |
@@ -9,7 +9,7 @@ Raspberry PI Background
 | 6/27/2025  | - Readings<br>- Essay<br>- Pseudocode                                                    | - Ordered Raspberry Pi<br>- Completed Readings                                                    |
 
 
-# Week 2 Progress Log
+# Week 2 
 Python Prep
 | Date       | Goals                                                                                   | Accomplishments                                                                                   |
 |------------|------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
@@ -19,7 +19,7 @@ Python Prep
 | 7/3/2025  | - Practice with course <br>                                                   | - n/a <br>                                                    |
 | 7/4/2025  | - Practice with course <br>  | - n/a <br>
 
-# Week 3 Progress Log
+# Week 3 
 Python Programming Using Raspberry PI
 | Date       | Goals                                                                                   | Accomplishments                                                                                   |
 |------------|------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
@@ -29,7 +29,7 @@ Python Programming Using Raspberry PI
 | 7/10/2025  | - n/a <br>                                                   | - n/a <br>                                                    |
 | 7/11/2025  | - n/a | - n/a <br>
 
-# Week 4 Progress Log
+# Week 4 
 Image Processing on Raspberry PI
 | Date       | Goals                                                                                   | Accomplishments                                                                                   |
 |------------|------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
@@ -39,7 +39,7 @@ Image Processing on Raspberry PI
 | 7/17/2025  | - n/a <br>                                                   | - n/a <br>                                                    |
 | 7/18/2025  | - n/a | - n/a <br
 
-# Week 5 Progress Log
+# Week 5 
 Connecting
 | Date       | Goals                                                                                   | Accomplishments                                                                                   |
 |------------|------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
@@ -49,7 +49,7 @@ Connecting
 | 7/24/2025  | - n/a <br>                                                   | - n/a <br>                                                    |
 | 7/25/2025  | - n/a | - n/a <br>
 
-# Week 6 Progress Log
+# Week 6 
 Implementation
 | Date       | Goals                                                                                   | Accomplishments                                                                                   |
 |------------|------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
