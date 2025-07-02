@@ -15,8 +15,8 @@ Make Intern familiar with computing skills in Python, Raspberry Pi, Practical Us
 
 
 ## Expected Outcomes
-* Make a base for Computing Sciences Grad studies
-* Make a foundation for Python Coding 
-* Familiarise with Raspberry Pi
-* Have a sense of great men who have made, computing sciences learning easy for us (Essay) 
+* Make a base for Computing Sciences Grad studies - 20% weight
+* Make a foundation for Python Coding  - 50% weight
+* Familiarise with Raspberry Pi - 20% weight
+* Have a sense of great men who have made, computing sciences learning easy for us (Essay) 10% weight
 
