@@ -4,7 +4,7 @@ Welcome to the Raspberry Pi based Internship
 
 Make Intern familiar with computing skills in Python, Raspberry Pi, Practical Use and to come extent possible to use Collaboration and AI tools 
 
-Skills to be acquired
+## Skills to be acquired
 1. Python Coding Basic to Intermediate Level
 1. Familiarity with Raspberry Pi - a micro scale linux
 1. Linux basic commands, linux variants on SD Cards
@@ -14,7 +14,7 @@ Skills to be acquired
 1. Camera, Speaker, Wifi Integration on Raspberry Pi 
 
 
-Expected Outcomes
+## Expected Outcomes
 * Make a base for Computing Sciences Grad studies
 * Make a foundation for Python Coding 
 * Familiarise with Raspberry Pi
