@@ -18,5 +18,5 @@ Make Intern familiar with computing skills in Python, Raspberry Pi, Practical Us
 * Make a base for Computing Sciences Grad studies
 * Make a foundation for Python Coding 
 * Familiarise with Raspberry Pi
-* Have a sense of great men who have built computing learning easy for us (Essay) 
+* Have a sense of great men who have made, computing sciences learning easy for us (Essay) 
 
