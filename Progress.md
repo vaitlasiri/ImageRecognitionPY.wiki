@@ -17,7 +17,7 @@ Python Prep
 | 7/1/2025  | - Practice with course <br> | - Organized WikiPage<br>-   Made progress with course (6/20)
 | 7/2/2025  | - Practice with course <br>                                                             | - Made progress with course (9/20) <br>                                                |
 | 7/3/2025  | - Practice with course <br>                                                   | - Made progress with course (13/20) n/a <br>                                                    |
-| 7/4/2025  | - Practice with course <br>  | - n/a <br>
+| 7/4/2025  | - Practice with course <br>  | - Made progress with course (17/20) <br>
 
 # Week 3 
 Python Programming Using Raspberry PI
