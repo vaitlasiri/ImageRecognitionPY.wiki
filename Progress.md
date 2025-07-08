@@ -23,7 +23,7 @@ Python Prep
 Python Programming Using Raspberry PI
 | Date       | Goals                                                                                   | Accomplishments                                                                                   |
 |------------|------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
-| 7/7/2025  | - n/a <br>                | - n/a <br> |
+| 7/7/2025  | - Finish up with python course (pdfs, images, emails) <br>                | - finished course! <br> |
 | 7/8/2025  | - n/a <br> | - n/a <br>
 | 7/9/2025  | - n/a <br>                                                             | - n/a <br>                                                |
 | 7/10/2025  | - n/a <br>                                                   | - n/a <br>                                                    |
