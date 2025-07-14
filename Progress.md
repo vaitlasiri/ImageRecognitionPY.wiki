@@ -26,8 +26,8 @@ Python Programming Using Raspberry PI
 | 7/7/2025  | - Finish up with python course (pdfs, images, emails) <br>                | - finished course! <br> |
 | 7/8/2025  | - Tinker with Raspberry Pi <br> | - Looked at Mendeley - Instructional videos <br>
 | 7/9/2025  | - Watch videos on Raspberry PI and how to implement <br>                                                             | -  Looked at recommended Raspberry Pi Course videos
-| 7/10/2025  | - n/a <br>                                                   | - n/a <br>                                                    |
-| 7/11/2025  | - n/a | - n/a <br>
+| 7/10/2025  | - Order all the necessary equipment to set up <br>                                                   | - Collected everything required (cables, sd card, fan) <br>                                                    |
+| 7/11/2025  | - Set up Raspberry Pi | - Set up complete! <br>
 
 # Week 4 
 Image Processing on Raspberry PI
