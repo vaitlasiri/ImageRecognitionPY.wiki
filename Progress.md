@@ -34,8 +34,8 @@ Image Processing on Raspberry PI
 | Date       | Goals                                                                                   | Accomplishments                                                                                   |
 |------------|------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
 | 7/14/2025  | - Set up web server on raspberry pi  <br> - Html webpage               | - Computer/Phone ran Raspberry Pi IP Address to access webpage <br> |
-| 7/15/2025  | - Enhance website <br> | - Camera Module <br>
-| 7/16/2025  | - n/a <br>                                                             | - Looked at how to integrate camera module (didn't connect it yet) <br> - Essay outline                                               |
+| 7/15/2025  | - Enhance website <br> | - Camera Module <br> - Looked at how to integrate camera module (didn't connect it yet) <br> - Essay Outline
+| 7/16/2025  | - n/a <br>                                                             | -  <br> -                                                |
 | 7/17/2025  | - n/a <br>                                                   | - n/a <br>                                                    |
 | 7/18/2025  | - n/a | - n/a <br
 
