@@ -43,8 +43,8 @@ Image Processing on Raspberry PI
 Connecting
 | Date       | Goals                                                                                   | Accomplishments                                                                                   |
 |------------|------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
-| 7/21/2025  | - n/a <br>                | - n/a <br> |
-| 7/22/2025  | - n/a <br> | - n/a <br>
+| 7/21/2025  | - Debug color issue <br>  - Face Recognition Algorithms               | - Converted RGB to BGR <br> - DLib |
+| 7/22/2025  | - VS Code & Augment <br> | - Watched videos on using Augment and its AI tools <br>
 | 7/23/2025  | - n/a <br>                                                             | - n/a <br>                                                |
 | 7/24/2025  | - n/a <br>                                                   | - n/a <br>                                                    |
 | 7/25/2025  | - n/a | - n/a <br>
