@@ -1,17 +1,17 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Comparative Analysis: High School Computer Science Curriculum Designs</h1>
-<h2>📋 Overview</h2>
+<h2> Overview</h2>
 <p>This document compares and contrasts three AI-generated high school CS curriculum outlines, focusing on an integrated pathway through AI, IoT, Raspberry Pi, and web/cloud technologies. These outputs were provided by ChatGPT, Claude, Loveable, and a user-defined curriculum framework. The final version is formatted for inclusion in a CS curriculum project's Wiki page.</p>
 <hr>
-<h2>🧠 Reference Frameworks</h2>
+<h2> Reference Frameworks</h2>
 
 Source | Title | Duration | Style
 -- | -- | -- | --
 ChatGPT | Pi-Powered Code Academy | 36 Weeks (Full Year) | Deep Project-Based Learning, Layered Unit Integration
 Lovable | High School Computer Science Curriculum | 36 Weeks (Full Year) | Modular, Highly Structured, Dual-Track Format
 Claude | From Code to Cloud | 18 Weeks (1 Semester) | Streamlined, Agile-Style Delivery with Compressed Milestones
-## 🗂️ Curriculum Structure Comparison
+## Curriculum Structure Comparison
 
 | Element | ChatGPT | Lovable | Claude |
 |--------|---------|---------|--------|
@@ -25,26 +25,26 @@ Claude | From Code to Cloud | 18 Weeks (1 Semester) | Streamlined, Agile-Style D
 | **AI Integration** | Web + sensor dashboard, recognition | AI image, voice, and security | Chatbot, vision AI, smart dashboard |
 | **Final Product** | Group capstone w/ full-stack demo | Team PRD + real system | Capstone pitch w/ AI + IoT fusion |
 
-## 🔍 Strengths & Unique Features
+## Strengths & Unique Features
 
-### ✅ ChatGPT Version: \"Pi-Powered Code Academy\"
+###  ChatGPT Version: \"Pi-Powered Code Academy\"
 - **Balanced Structure**: Strong balance between theory and hardware/software integration.
 - **Web Integration Emphasis**: Flask, AI voice assistant, IoT dashboard.
 - **Strong Capstone Culture**: Students pitch product ideas with PRDs and cloud deployment.
 - **Industry Tie-ins**: Suggests guest lectures, tech fairs, and dual enrollment.
 
-### ✅ Lovable Version: Modular + Rigorous
+### Lovable Version: Modular + Rigorous
 - **Granular Weekly Breakdown**: Very specific weekly progression with exact deliverables.
 - **Split Units (A/B)**: Helps scaffold concepts from basics to project.
 - **Expanded Projects**: Multiple major projects (game, face recognition, voice room, etc).
 - **Clear Assessment System**: Weighted rubrics, emphasizing formative learning.
 
-### ✅ Claude Version: Agile and Efficient
+### Claude Version: Agile and Efficient
 - **Compressed Timeline**: 18-week completion makes it ideal for semester-long offerings.
 - **Fast Hardware Turnaround**: Raspberry Pi projects start in Week 5.
 - **Integrated Ethics & AI Reflection**: Promotes critical thinking around AI.
 - **Final Product Ideas**: Highly creative capstone options like AI greenhouses or content creators.
-## 🔄 Shared Features Across All Curricula
+## Shared Features Across All Curricula
 
 | Feature | Present In |
 |---------|------------|
@@ -58,7 +58,7 @@ Claude | From Code to Cloud | 18 Weeks (1 Semester) | Streamlined, Agile-Style D
 | Final Capstone Project | All |
 
 <hr>
-<h2>📘 Summary Recommendations</h2>
+<h2> Summary Recommendations</h2>
 <p><strong>For a Full-Year Course</strong>:</p>
 <ul>
 <li>
@@ -87,7 +87,7 @@ Claude | From Code to Cloud | 18 Weeks (1 Semester) | Streamlined, Agile-Style D
 </li>
 </ul>
 <hr>
-<h2>📂 Wiki Metadata</h2>
+<h2>  Wiki Metadata</h2>
 <ul>
 <li>
 <p><strong>Page Name</strong>: <code inline="">HighSchoolCS_AI_IoT_Comparison</code></p>
