@@ -11,6 +11,19 @@ Source | Title | Duration | Style
 ChatGPT | Pi-Powered Code Academy | 36 Weeks (Full Year) | Deep Project-Based Learning, Layered Unit Integration
 Lovable | High School Computer Science Curriculum | 36 Weeks (Full Year) | Modular, Highly Structured, Dual-Track Format
 Claude | From Code to Cloud | 18 Weeks (1 Semester) | Streamlined, Agile-Style Delivery with Compressed Milestones
+## 🗂️ Curriculum Structure Comparison
+
+| Element | ChatGPT | Lovable | Claude |
+|--------|---------|---------|--------|
+| **Unit Count** | 5 | 5 (10 subunits) | 5 |
+| **Starts with** | Python + Linux | Python + Linux | Python + Linux |
+| **Ends with** | Capstone + Cloud + PRD | Capstone + Cloud | Capstone + Cloud |
+| **AI Tools Usage** | GitHub Copilot, Claude, OpenAI | Copilot, Claude, ChatGPT | OpenAI, Claude, Google Vision |
+| **Hardware Integration** | Starts Week 7 | Starts Week 9 | Starts Week 5 |
+| **Game Development** | Early (Unit 1) | Mid (Unit 1B) | Early (Weeks 3-4) |
+| **IoT Focus** | Sensor, camera, voice, security | Dorm monitor, voice control | Smart room monitor, automation |
+| **AI Integration** | Web + sensor dashboard, recognition | AI image, voice, and security | Chatbot, vision AI, smart dashboard |
+| **Final Product** | Group capstone w/ full-stack demo | Team PRD + real system | Capstone pitch w/ AI + IoT fusion |
 
 
 <hr>
