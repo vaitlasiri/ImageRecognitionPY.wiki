@@ -25,6 +25,37 @@ Claude | From Code to Cloud | 18 Weeks (1 Semester) | Streamlined, Agile-Style D
 | **AI Integration** | Web + sensor dashboard, recognition | AI image, voice, and security | Chatbot, vision AI, smart dashboard |
 | **Final Product** | Group capstone w/ full-stack demo | Team PRD + real system | Capstone pitch w/ AI + IoT fusion |
 
+## 🔍 Strengths & Unique Features
+
+### ✅ ChatGPT Version: \"Pi-Powered Code Academy\"
+- **Balanced Structure**: Strong balance between theory and hardware/software integration.
+- **Web Integration Emphasis**: Flask, AI voice assistant, IoT dashboard.
+- **Strong Capstone Culture**: Students pitch product ideas with PRDs and cloud deployment.
+- **Industry Tie-ins**: Suggests guest lectures, tech fairs, and dual enrollment.
+
+### ✅ Lovable Version: Modular + Rigorous
+- **Granular Weekly Breakdown**: Very specific weekly progression with exact deliverables.
+- **Split Units (A/B)**: Helps scaffold concepts from basics to project.
+- **Expanded Projects**: Multiple major projects (game, face recognition, voice room, etc).
+- **Clear Assessment System**: Weighted rubrics, emphasizing formative learning.
+
+### ✅ Claude Version: Agile and Efficient
+- **Compressed Timeline**: 18-week completion makes it ideal for semester-long offerings.
+- **Fast Hardware Turnaround**: Raspberry Pi projects start in Week 5.
+- **Integrated Ethics & AI Reflection**: Promotes critical thinking around AI.
+- **Final Product Ideas**: Highly creative capstone options like AI greenhouses or content creators.
+## 🔄 Shared Features Across All Curricula
+
+| Feature | Present In |
+|---------|------------|
+| Python Foundations | All |
+| Raspberry Pi Hardware | All |
+| OpenCV & Face Recognition | All |
+| Game Development | All |
+| IoT Integration (motion, voice) | All |
+| AI Tools and APIs | All |
+| Cloud Hosting / Deployment | All |
+| Final Capstone Project | All |
 
 <hr>
 <h2>📘 Summary Recommendations</h2>
