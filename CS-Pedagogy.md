@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>Comparative Analysis: High School Computer Science Curriculum Designs</h1>
 <h2>📋 Overview</h2>
-<p>This document compares and contrasts three AI-generated high school CS curriculum outlines, focusing on an integrated pathway through AI, IoT, Raspberry Pi, and web/cloud technologies. These outputs were provided by ChatGPT, Claude, and a user-defined curriculum framework. The final version is formatted for inclusion in a CS curriculum project's Wiki page.</p>
+<p>This document compares and contrasts three AI-generated high school CS curriculum outlines, focusing on an integrated pathway through AI, IoT, Raspberry Pi, and web/cloud technologies. These outputs were provided by ChatGPT, Claude, Loveable, and a user-defined curriculum framework. The final version is formatted for inclusion in a CS curriculum project's Wiki page.</p>
 <hr>
 <h2>🧠 Reference Frameworks</h2>
 
