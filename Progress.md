@@ -47,7 +47,7 @@ Connecting
 | 7/22/2025  | - VS Code & Augment <br> | - Watched videos on using Augment and its AI tools <br>
 | 7/23/2025  | - Work with Ai tools/projects <br>                                                             | - Attempted website with CLaude Ai and LOvable Ai <br> - Augment Ai tool with image recognition project                                                |
 | 7/24/2025  | - Compare Ai Models with pedagogy model <br>                                                   | - Tinkered around with Claude,ChatGPT and Lovable <br>                                                    |
-| 7/25/2025  | - n/a | - n/a <br>
+| 7/25/2025  | - Work on CS Pedagogy Model | - Created a page on wiki with markdown format comparing each model together <br>
 
 # Week 6 
 Implementation
