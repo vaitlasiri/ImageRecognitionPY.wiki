@@ -53,8 +53,8 @@ Connecting
 Implementation
 | Date       | Goals                                                                                   | Accomplishments                                                                                   |
 |------------|------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
-| 7/28/2025  | - Essay <br>                | - Worked on essay <br> |
-| 7/29/2025  | - Essay work <br> | - Essay Progress <br>
-| 7/30/2025  | -  Essay 3rd Paragraph <br>                                                             | - Completed the 3rd Paragraph of the essay <br>                                                |
-| 7/31/2025  | - 4th & 5th Paragraphs <br>                                                   | -  Essay progress <br>                                                    |
-| 8/1/2025  | - n/a | - n/a <br>
+| 7/28/2025  | - Essay <br>                | - Worked on essay (Introduction, Sources, Planning) <br> |
+| 7/29/2025  | - Essay work <br> | - Origin Paragraph <br>
+| 7/30/2025  | -  Development Paragraph <br>                                                             | - Completed the 3rd Paragraph of the essay <br>                                                |
+| 7/31/2025  | - Growth & Impact Paragraphs <br>                                                   | -  Essay progress <br>                                                    |
+| 8/1/2025  | - Conclusion & Citations | - Essay Completed! <br>
