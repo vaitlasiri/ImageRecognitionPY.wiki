@@ -58,3 +58,9 @@ Implementation
 | 7/30/2025  | -  Development Paragraph <br>                                                             | - Completed the 3rd Paragraph of the essay <br>                                                |
 | 7/31/2025  | - Growth & Impact Paragraphs <br>                                                   | -  Essay progress <br>                                                    |
 | 8/1/2025  | - Conclusion & Citations | - Essay Completed! <br>
+
+# Week 7
+Implementation
+| Date       | Goals                                                                                   | Accomplishments                                                                                   |
+|------------|------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
+|8/5/2025 | - Research EEG & ECG Sensors | - Research EEG & ECG and their use with Raspberry Pi |
