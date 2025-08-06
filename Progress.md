@@ -60,7 +60,8 @@ Implementation
 | 8/1/2025  | - Conclusion & Citations | - Essay Completed! <br>
 
 # Week 7
-Implementation
+EEG & ECG
 | Date       | Goals                                                                                   | Accomplishments                                                                                   |
 |------------|------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
 |8/5/2025 | - Research EEG & ECG Sensors | - Research EEG & ECG and their use with Raspberry Pi |
+|8/6/2025 | - Research Sensors & Integration with Raspberry Pi | - Raspberry Pi-to-brain interface |
