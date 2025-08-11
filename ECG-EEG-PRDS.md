@@ -3,7 +3,7 @@
  **1. Overview**
 This project aims to track sleep stages using EEG and ECG sensors connected to a Raspberry Pi. It will analyze brainwave activity to determine sleep stages (Awake, Light Sleep, Deep Sleep, REM) and monitor heart rate variability for additional insights. The system will provide a detailed sleep quality report each morning.
 
-** 2. Objectives**
+**2. Objectives**
 - Provide accurate sleep stage detection in real time.
 - Store historical sleep data for trend analysis.
 - Offer actionable insights to improve sleep quality.
