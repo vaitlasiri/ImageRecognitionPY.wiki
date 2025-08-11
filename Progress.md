@@ -63,5 +63,8 @@ Implementation
 EEG & ECG
 | Date       | Goals                                                                                   | Accomplishments                                                                                   |
 |------------|------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
-|8/5/2025 | - Research EEG & ECG Sensors | - Research EEG & ECG and their use with Raspberry Pi |
+|8/4/2025 | - Research EEG & ECG Sensors | - Research EEG & ECG and their use with Raspberry Pi |
+|8/5/2025 | - Research Sensors & Integration with Raspberry Pi | - Raspberry Pi-to-brain interface |
 |8/6/2025 | - Research Sensors & Integration with Raspberry Pi | - Raspberry Pi-to-brain interface |
+|8/7/2025 | - Research Sensors & Integration with Raspberry Pi | - Raspberry Pi-to-brain interface |
+|8/8/2025 | - 5 ideas and create PRD (project requirement document) | - All 5 PRD's created |
