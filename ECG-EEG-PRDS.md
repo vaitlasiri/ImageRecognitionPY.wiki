@@ -45,7 +45,7 @@ This project aims to track sleep stages using EEG and ECG sensors connected to a
 - Stage detection accuracy >80%
 - Report generation <10 seconds after waking
 
-# Irregular Heartbeat Detector (Heart Attack Awareness)
+# Irregular Heartbeat Detector 
 
 ## 1. Overview
 This project uses an ECG sensor with a Raspberry Pi to detect irregular heartbeat patterns in real time. The system can issue immediate alerts if dangerous arrhythmias are detected.
